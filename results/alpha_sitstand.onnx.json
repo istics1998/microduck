@@ -1,0 +1,41 @@
+{
+  "deployment_no_push": false,
+  "standby_policy": "alpha_stand.onnx",
+  "settle_seconds": 1.0,
+  "reset_policy_history_at_entry": false,
+  "speed_feedback": false,
+  "observer_profile": null,
+  "behavior_duration_override": null,
+  "file": "alpha_sitstand.onnx",
+  "case": "sitstand",
+  "task": "Mjlab-SitStand-Flat-MicroDuck",
+  "status": "executed",
+  "seconds": 10,
+  "seed": 42,
+  "active_policy_ticks": 500,
+  "reset_count": 0,
+  "command_adapter": null,
+  "requested_speed": null,
+  "policy_path": "assets/alpha_sitstand.onnx",
+  "policy_sha256": "a6f102d9fd655782ba85bfffe18175c34621da719cffcdd673be7982a06fc254",
+  "action_scale": 1.0,
+  "physics": "MuJoCo Warp+BAM, legacy plastic servos, canonical 61-to-65 mapping",
+  "initial_tilt_deg": 8.677063941955566,
+  "external_interval_pushes": true,
+  "termination_mode": "deployment without automatic fall reset; final pose is reported",
+  "min_height": 0.059180233627557755,
+  "max_tilt_deg": 8.512208938598633,
+  "final_height": 0.11589769273996353,
+  "final_tilt_deg": 5.069099426269531,
+  "displacement_xyz": [
+    0.009890077635645866,
+    -0.04565736651420593,
+    0.001279488205909729
+  ],
+  "video": "results/alpha_sitstand.mp4",
+  "mean_body_velocity_after_4s": [
+    0.005070647224783897,
+    -0.0014498550444841385,
+    0.00980305951088667
+  ]
+}

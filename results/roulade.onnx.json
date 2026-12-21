@@ -1,0 +1,41 @@
+{
+  "deployment_no_push": false,
+  "standby_policy": "alpha_stand.onnx",
+  "settle_seconds": 1.0,
+  "reset_policy_history_at_entry": false,
+  "speed_feedback": false,
+  "observer_profile": null,
+  "behavior_duration_override": null,
+  "file": "roulade.onnx",
+  "case": "roulade",
+  "task": "Mjlab-Roulade-Flat-MicroDuck",
+  "status": "executed",
+  "seconds": 8,
+  "seed": 42,
+  "active_policy_ticks": 50,
+  "reset_count": 0,
+  "command_adapter": null,
+  "requested_speed": null,
+  "policy_path": "assets/roulade.onnx",
+  "policy_sha256": "3d60da08fc13f29c1b57f41977aa898132c0d60042100149d8e775affcbca32b",
+  "action_scale": 1.0,
+  "physics": "MuJoCo Warp+BAM, legacy plastic servos, canonical 61-to-65 mapping",
+  "initial_tilt_deg": 3.563647985458374,
+  "external_interval_pushes": false,
+  "termination_mode": "deployment without automatic fall reset; final pose is reported",
+  "min_height": 0.03592129424214363,
+  "max_tilt_deg": 173.05833435058594,
+  "final_height": 0.1156918928027153,
+  "final_tilt_deg": 0.49692827463150024,
+  "displacement_xyz": [
+    0.22913676500320435,
+    0.3005259335041046,
+    -0.003218226134777069
+  ],
+  "video": "results/roulade.mp4",
+  "mean_body_velocity_after_4s": [
+    -5.979531488264911e-05,
+    0.00013377246796153486,
+    9.913649410009384e-05
+  ]
+}

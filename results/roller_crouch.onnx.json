@@ -1,0 +1,41 @@
+{
+  "deployment_no_push": false,
+  "standby_policy": "alpha_stand.onnx",
+  "settle_seconds": 1.0,
+  "reset_policy_history_at_entry": false,
+  "speed_feedback": false,
+  "observer_profile": null,
+  "behavior_duration_override": null,
+  "file": "roller_crouch.onnx",
+  "case": "crouch",
+  "task": "Mjlab-RollerCrouch-Flat-MicroDuck",
+  "status": "executed",
+  "seconds": 10,
+  "seed": 42,
+  "active_policy_ticks": 175,
+  "reset_count": 0,
+  "command_adapter": null,
+  "requested_speed": null,
+  "policy_path": "assets/roller_crouch.onnx",
+  "policy_sha256": "a1a084be240469c76ac9d3fa44d4792f16d4b1da60398b3ecd3cfc5e2244d990",
+  "action_scale": 0.8,
+  "physics": "MuJoCo Warp+BAM, legacy plastic servos, canonical 61-to-65 mapping",
+  "initial_tilt_deg": 0.0,
+  "external_interval_pushes": true,
+  "termination_mode": "deployment without automatic fall reset; final pose is reported",
+  "min_height": 0.06633789092302322,
+  "max_tilt_deg": 16.262344360351562,
+  "final_height": 0.1265384703874588,
+  "final_tilt_deg": 12.445669174194336,
+  "displacement_xyz": [
+    0.7049821019172668,
+    1.0893604755401611,
+    -0.009537160396575928
+  ],
+  "video": "results/roller_crouch.mp4",
+  "mean_body_velocity_after_4s": [
+    0.16627760231494904,
+    0.0008106917957775295,
+    0.03890518844127655
+  ]
+}

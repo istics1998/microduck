@@ -1,0 +1,41 @@
+{
+  "deployment_no_push": false,
+  "standby_policy": "alpha_stand.onnx",
+  "settle_seconds": 1.0,
+  "reset_policy_history_at_entry": false,
+  "speed_feedback": false,
+  "observer_profile": null,
+  "behavior_duration_override": null,
+  "file": "alpha_walking.onnx",
+  "case": "walk",
+  "task": "Mjlab-Velocity-Flat-MicroDuck",
+  "status": "executed",
+  "seconds": 8,
+  "seed": 42,
+  "active_policy_ticks": 400,
+  "reset_count": 0,
+  "command_adapter": null,
+  "requested_speed": null,
+  "policy_path": "assets/alpha_walking.onnx",
+  "policy_sha256": "e36332d383997d51401897734cd3e79cf5038406feddb18b4d57ecfb141daa6c",
+  "action_scale": 1.0,
+  "physics": "MuJoCo Warp+BAM, legacy plastic servos, canonical 61-to-65 mapping",
+  "initial_tilt_deg": 0.0,
+  "external_interval_pushes": true,
+  "termination_mode": "deployment without automatic fall reset; final pose is reported",
+  "min_height": 0.11207382380962372,
+  "max_tilt_deg": 9.50528621673584,
+  "final_height": 0.12033728510141373,
+  "final_tilt_deg": 3.362374782562256,
+  "displacement_xyz": [
+    0.5709474086761475,
+    0.1475502848625183,
+    -0.006509266793727875
+  ],
+  "video": "results/alpha_walking.mp4",
+  "mean_body_velocity_after_4s": [
+    0.10782256722450256,
+    -0.0027049474883824587,
+    -0.0006076727877371013
+  ]
+}

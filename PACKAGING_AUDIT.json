@@ -1,0 +1,9 @@
+{
+  "simulation_rerun": false,
+  "upstream_blob_files_verified": 189,
+  "final_result_policy_hashes_verified": 10,
+  "bundled_mjcf_file_references_verified": 367,
+  "replay_logic": "Unchanged from the previously validated final release; Xiaoxiaobai default source path relocated inside this repository.",
+  "required_local_machine_files": [],
+  "credential_scan": "No GitHub tokens included in repository content."
+}

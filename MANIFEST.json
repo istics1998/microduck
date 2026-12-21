@@ -1,0 +1,1194 @@
+{
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 95,
+      "sha256": "0b872ecd152ab8ac407d1a0851407f3cd669910be609cbccf59bbbd2f6956a50"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 11351,
+      "sha256": "2d3fd9ffffa70a4307498ec630b14a6b4731e010f8ddda92686eaf65733c2dfe"
+    },
+    {
+      "path": "PACKAGING_AUDIT.json",
+      "bytes": 417,
+      "sha256": "007a11da108a8f27d348562d6a539d3883907e635fd6bd2a713e0100e0f8ce4e"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5846,
+      "sha256": "31d9e46657eca1068e3eca1274c000f29bc6c51aa9220b77f1f68b7c8feb14df"
+    },
+    {
+      "path": "THIRD_PARTY.md",
+      "bytes": 767,
+      "sha256": "f762af4aac71bb9d931116c41ae3d250a304e676b0915dcbaec0ce6fe5eca569"
+    },
+    {
+      "path": "UPSTREAM.json",
+      "bytes": 28023,
+      "sha256": "446f9b12b7400d38370c23c941bacce603e5a258d8827ae06c51b419cab1ec76"
+    },
+    {
+      "path": "VALIDATION.json",
+      "bytes": 2081,
+      "sha256": "5ee6518ab662a6586518d5194a02436d60a1bce97d09565d95336eb8b3a11859"
+    },
+    {
+      "path": "assets/alpha_ground_pick.onnx",
+      "bytes": 793685,
+      "sha256": "ffbf5109982ff999b0ba53afe86b9ae731bbec679d67fb7f8ab4c52152c88872"
+    },
+    {
+      "path": "assets/alpha_sitstand.onnx",
+      "bytes": 793695,
+      "sha256": "a6f102d9fd655782ba85bfffe18175c34621da719cffcdd673be7982a06fc254"
+    },
+    {
+      "path": "assets/alpha_stand.onnx",
+      "bytes": 793705,
+      "sha256": "1569268713e40deea795dd2922dba50d3621e15a872855408b6b1b125b1c094b"
+    },
+    {
+      "path": "assets/alpha_walking.onnx",
+      "bytes": 793705,
+      "sha256": "e36332d383997d51401897734cd3e79cf5038406feddb18b4d57ecfb141daa6c"
+    },
+    {
+      "path": "assets/ball_kick_left.onnx",
+      "bytes": 793685,
+      "sha256": "d6928284dccd3dd61e08bf2f760effa74309fbefd97b2b31afb2a60f526d196a"
+    },
+    {
+      "path": "assets/ball_kick_right.onnx",
+      "bytes": 793685,
+      "sha256": "147a32c388c6b19111b3ac3b550a9a6dc8b8bf267118af4d8c3712522eedb5af"
+    },
+    {
+      "path": "assets/manifest.json",
+      "bytes": 2638,
+      "sha256": "5c6a73f95f388f131aaef570f6113f0d36b84a72d5755662cd57e67adf7fd24c"
+    },
+    {
+      "path": "assets/roller.onnx",
+      "bytes": 793934,
+      "sha256": "7b581097a9bc4782a695fd7654edb0c565649ad593ae439563ddf4b2b2e8a8c7"
+    },
+    {
+      "path": "assets/roller_crouch.onnx",
+      "bytes": 793685,
+      "sha256": "a1a084be240469c76ac9d3fa44d4792f16d4b1da60398b3ecd3cfc5e2244d990"
+    },
+    {
+      "path": "assets/roulade.onnx",
+      "bytes": 793685,
+      "sha256": "3d60da08fc13f29c1b57f41977aa898132c0d60042100149d8e775affcbca32b"
+    },
+    {
+      "path": "assets/velstand.onnx",
+      "bytes": 793705,
+      "sha256": "ce894d30b3343036d499bfac1102bdaa58d59a21c1b58401ecb70fb6a2f63e0a"
+    },
+    {
+      "path": "check_outputs.py",
+      "bytes": 2740,
+      "sha256": "067abef65f72377edfe5a61558dd7416e68ec5af26f5eef4c6ebce1b907950c5"
+    },
+    {
+      "path": "licenses/microduck-Apache-2.0.txt",
+      "bytes": 11351,
+      "sha256": "2d3fd9ffffa70a4307498ec630b14a6b4731e010f8ddda92686eaf65733c2dfe"
+    },
+    {
+      "path": "licenses/microduck-models.txt",
+      "bytes": 1148,
+      "sha256": "51526767ce31785f88f318ede4870f4b0d466267c79ce6fb9009c682f798da30"
+    },
+    {
+      "path": "patches/microduck-mouth-layout.patch",
+      "bytes": 1037,
+      "sha256": "f1a037422de8ea698e551a409b8a924f0c6a27e9e3d68a058f59084934ba65c1"
+    },
+    {
+      "path": "requirements/runtime.txt",
+      "bytes": 2692,
+      "sha256": "0f2041289b452e32cf16b1a33e1ab50f1b07a5c6636e1f9db074d6b7f315164a"
+    },
+    {
+      "path": "results/alpha_ground_pick.mp4",
+      "bytes": 153161,
+      "sha256": "d3615c92d6951c64de02762ef9c59468b2e77003b7eadfb9f15c5cb4b3b4d6b3"
+    },
+    {
+      "path": "results/alpha_ground_pick.onnx.json",
+      "bytes": 1363,
+      "sha256": "7be659891cff5de6856a4c653c69e20a051b88c568034385ba66ecf3a5691fcb"
+    },
+    {
+      "path": "results/alpha_sitstand.mp4",
+      "bytes": 117678,
+      "sha256": "fb49cd9bbda0493921e9b0404bebf19b74646b359af09ba6b663e8626ad0b1d5"
+    },
+    {
+      "path": "results/alpha_sitstand.onnx.json",
+      "bytes": 1315,
+      "sha256": "31c79dd1796a97e0967f69b2ec18e0efb9f3f02fef553d206272514f6415acde"
+    },
+    {
+      "path": "results/alpha_stand.mp4",
+      "bytes": 129151,
+      "sha256": "70e4d535bf1c847059c520d521af8b5aebc2dbd4d6ae2da624125a4f41174034"
+    },
+    {
+      "path": "results/alpha_stand.onnx.json",
+      "bytes": 1293,
+      "sha256": "c78652c3c3515c76191416cd124527bc57cf010f30fcbc6aeed17afc5629833e"
+    },
+    {
+      "path": "results/alpha_walking.mp4",
+      "bytes": 257640,
+      "sha256": "b16ac74f05003f7fa63f31c537468b74f5efbcf445146a30137ca379e993aecf"
+    },
+    {
+      "path": "results/alpha_walking.onnx.json",
+      "bytes": 1290,
+      "sha256": "1a58e6f4d270557990dbe7130e816ba8468f69e93c16242b0286b52bb5d217cd"
+    },
+    {
+      "path": "results/ball_kick_left.mp4",
+      "bytes": 97530,
+      "sha256": "937f4cb03dfc217ce798f8c09ec828e6d78140449d3ed6f290c0e7c4f121a0ee"
+    },
+    {
+      "path": "results/ball_kick_left.onnx.json",
+      "bytes": 1432,
+      "sha256": "ed345dd69759c59b1248a960e406fca48aa16d77a3ab29412b2ceb8b4144bf17"
+    },
+    {
+      "path": "results/ball_kick_right.mp4",
+      "bytes": 90661,
+      "sha256": "efe5612bf324feed68ef272f39ee32956a46896595dec0feae61e2740e8bbe56"
+    },
+    {
+      "path": "results/ball_kick_right.onnx.json",
+      "bytes": 1426,
+      "sha256": "8a22afb311c964a67817df9513ff873d5bb532820192b215a875165f6fb74e92"
+    },
+    {
+      "path": "results/index.html",
+      "bytes": 1019,
+      "sha256": "566d3f89211af392787af0bd1b590a2baba7923c42692b4227cf23ae04755776"
+    },
+    {
+      "path": "results/roller.mp4",
+      "bytes": 270354,
+      "sha256": "28c32513cd6fe7f9c4db2f2144f38b5f945863f31ba3307c4b9b09b2bfebebae"
+    },
+    {
+      "path": "results/roller.onnx.json",
+      "bytes": 1274,
+      "sha256": "ba95bc9bc4d5d4bfdebe3dc2fe87ab85f30b959d343904d7a2dc6930df67d810"
+    },
+    {
+      "path": "results/roller_crouch.mp4",
+      "bytes": 349905,
+      "sha256": "452fe69e16dcfa3deea0721c8259f426ba3a73043c03df38d711a40db5a0f6a2"
+    },
+    {
+      "path": "results/roller_crouch.onnx.json",
+      "bytes": 1295,
+      "sha256": "e11336e6621da0ea137359a623da935617ea91522fe9dc0aca4c6c0280c1bbe7"
+    },
+    {
+      "path": "results/roulade.mp4",
+      "bytes": 194242,
+      "sha256": "085333c4113c6ce003846d85c497e4f66d3b1d15faf35201324243543c40a366"
+    },
+    {
+      "path": "results/roulade.onnx.json",
+      "bytes": 1294,
+      "sha256": "d00f82d8c5b35fc4aada86624bc07629b9e54ca43629d8d654c851d7384ca94d"
+    },
+    {
+      "path": "results/velstand.mp4",
+      "bytes": 414677,
+      "sha256": "204e1564d742ffe700213277ad9a76f4d3e2fef9fadfa0c8e362a1471483ede3"
+    },
+    {
+      "path": "results/velstand.onnx.json",
+      "bytes": 1286,
+      "sha256": "9d11a2bb6878fcaf36c9301eb544a7ca7bb37f87a910bd197743c00592832906"
+    },
+    {
+      "path": "run.sh",
+      "bytes": 271,
+      "sha256": "cde60e3ed0b98ccb8f14b69698ff59d82da0e392e5ba657bfcf3bb47e0fab008"
+    },
+    {
+      "path": "run_all.sh",
+      "bytes": 339,
+      "sha256": "42e2a635c13422960d4aff76dcb662df01061ef482fcc722f7e77b0900eb8952"
+    },
+    {
+      "path": "setup.sh",
+      "bytes": 579,
+      "sha256": "cb2140bf69633226482e0ab76afb163512b78a3d3644be106d0cf115762d3f88"
+    },
+    {
+      "path": "tools/replay_microduck_gpu_catalog.py",
+      "bytes": 11551,
+      "sha256": "5fdb49775b5a66626eda49f5034001ffe638e97e842107ba0442daf933c98151"
+    },
+    {
+      "path": "upstream/LICENSE",
+      "bytes": 11351,
+      "sha256": "2d3fd9ffffa70a4307498ec630b14a6b4731e010f8ddda92686eaf65733c2dfe"
+    },
+    {
+      "path": "upstream/LICENSE-MODELS.md",
+      "bytes": 1148,
+      "sha256": "51526767ce31785f88f318ede4870f4b0d466267c79ce6fb9009c682f798da30"
+    },
+    {
+      "path": "upstream/README.md",
+      "bytes": 16291,
+      "sha256": "ea16a921fa75b41f3b3d7fc26ed9d4086387f5c934461deb1360d5f08f9e318c"
+    },
+    {
+      "path": "upstream/pyproject.toml",
+      "bytes": 5495,
+      "sha256": "7c75ef7a77494eda7a346a64cd7e0a81861b76be3942aaa3beb6f3fa5dee07f1"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/actuator/__init__.py",
+      "bytes": 328,
+      "sha256": "181bfbec32115818720695915322f6e2c860fe87767570662a029f8e2d01f12d"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/actuator/friction_dr_bam.py",
+      "bytes": 8853,
+      "sha256": "4de4e35a8af0a257f832d0b38d5d45aea6058198affe14af994b78e7664667ef"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/bam_servos.py",
+      "bytes": 4409,
+      "sha256": "ac3836498dbd01e6c3c68875fd3e08bdf6c433f464fad7c1c155045b28c1a36f"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/checkpoints.py",
+      "bytes": 4818,
+      "sha256": "e66ce30e25ad457fbc9478c9d747f62ca5d49c67c637b9d7976d13588788e1e9"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/export.py",
+      "bytes": 12688,
+      "sha256": "03e16d99d4d0323b1e0718aeb02e4e0686f62026caf322a970538d92740d19cd"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/hf_jobs.py",
+      "bytes": 20914,
+      "sha256": "9350d21ee3bbf3d562525ef88470c09cc943d449aea3f62c4a08b3a8ae247730"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/layout.py",
+      "bytes": 5014,
+      "sha256": "f5900922f13fdc96b5c50c507439ef6640d70c5cb984ab075d2e577762772091"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/legacy_ckpt.py",
+      "bytes": 6794,
+      "sha256": "874f065d4bd65b3d165672267b10543d49d5f25e49e6d234094cc55a8ee54547"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/pickup/__init__.py",
+      "bytes": 453,
+      "sha256": "7f9ef6fbcbd8b157b71f978092f41cdf8505992a6ecd91b59fc2b0fdef8cad2f"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/pickup/features.py",
+      "bytes": 4030,
+      "sha256": "e1f49f64ce597215bca8d2734476fe5aa615a46a6bb6387c57fdd9a4b35f5015"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/pickup/hand.py",
+      "bytes": 16894,
+      "sha256": "65c8ba2e0c9288c3e6467eff2275580e6d7863ed04a4efad657078291727f5c6"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/pickup/model.py",
+      "bytes": 4909,
+      "sha256": "d738f60870bfa44be8d14afca4ec05d2c1920968202419bd814949b25d94813e"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/publish/__init__.py",
+      "bytes": 329,
+      "sha256": "7768b41714b565cc97b5553a170b5d95cf17abafe6baa0f9a4be0b7e8cfec7bf"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/publish/cli.py",
+      "bytes": 12831,
+      "sha256": "13ae258c00eff222b3456d2f2026484ef7a131477ef23848e80a3ff43004dfd6"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/publish/manifest.py",
+      "bytes": 21064,
+      "sha256": "d54ef7434bd051a1b61b73088bfc8e32d9ea25b2cadf1c63005342524f18c2c8"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/publish/training.py",
+      "bytes": 23938,
+      "sha256": "54fab47dec301229f486630fa2a330176558f373b4d28ec481c2f7d2013471af"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/add_backlash.py",
+      "bytes": 5867,
+      "sha256": "805a17ba4ad60f7a2ba20ff90879ad93a6db66013150c5ad9be3d31bc7b4252c"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/additional.xml",
+      "bytes": 963,
+      "sha256": "8e5466e017dfa06c734afcf2188311af36f190cef863372132f4ed304cafa390"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/allcollisions_contacts.xml",
+      "bytes": 1413,
+      "sha256": "f6305b115ba9e76ceb917053a62c98eb4b6f17fc39f3d2db61e6591a9b5390f2"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/22x16x4_bearing__configuration__22x16x4_sealed.part",
+      "bytes": 437,
+      "sha256": "ed5051810346f2d843581c29cbb1af046e263ed807f295c537390a59eb6bc1a4"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/22x16x4_bearing__configuration__22x16x4_sealed.stl",
+      "bytes": 144084,
+      "sha256": "1279b22013fe7bddadc353e36042b95038626f6e09647c68ad1fe2878b586829"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/ankle_left.part",
+      "bytes": 377,
+      "sha256": "3d6410b5d02bf9756018d00575cd98a62d16b9f086414dcd63bc55c3de29eed4"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/ankle_left.stl",
+      "bytes": 345684,
+      "sha256": "39a7b5ea50c1e2ebfdd247d856e819ef0a7e1b96c1e902a5d81a61fe802a1e0e"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/ankle_right.part",
+      "bytes": 378,
+      "sha256": "403b6dd35502830eb2f7cf1d092ef58e208cb2a365c5a7d30948fa5290a0cba2"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/ankle_right.stl",
+      "bytes": 362384,
+      "sha256": "16aac0038696ce18414a33e1f6351c567c0e5157196c96c81c3d54574ca1fb35"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/bearing_f6700.part",
+      "bytes": 380,
+      "sha256": "7503c717571ee843100694b9231cd0e127c5b901c79da4578f889f06f58ebb32"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/bearing_f6700.stl",
+      "bytes": 100884,
+      "sha256": "7ecc2bdd7ce31e0b1056d1e31e29d861cfb419121f6d04916d8c6a61dcb2a4fd"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/bottom_head_shell.part",
+      "bytes": 383,
+      "sha256": "fee5977db40fe06d24930e0b4129cb9942660a1c390595c8168f742526799bcb"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/bottom_head_shell.stl",
+      "bytes": 688484,
+      "sha256": "a38c5f029b6bb3bb5deb58aeb8fddd56180be72387446e6575ee197dc1f9ec6e"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/cable_guide.part",
+      "bytes": 378,
+      "sha256": "bf2d095a87aec16250063671998abd8c5dcb0cd5e4ff4e658b4308b4b70eb77c"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/cable_guide.stl",
+      "bytes": 393784,
+      "sha256": "3cc282a4936536d082b4ae4199f9bb9484fd416de0e6e5d6c5eec5c5a768190d"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/eye.part",
+      "bytes": 370,
+      "sha256": "b35a8a861a1a83e1605b00fde0a9ec9d7af921d1afbf1c537a4acf67b86327f8"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/eye.stl",
+      "bytes": 656884,
+      "sha256": "11457f6c0859354bc8b8cfa94e45ad4f8f5f809c70f01b02ecbb128231b77c59"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/face_part.part",
+      "bytes": 376,
+      "sha256": "03a75d6acdb979619e1f99f6f0c80469910eb45712c9084ac8f9b69687f30d17"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/face_part.stl",
+      "bytes": 1048484,
+      "sha256": "0be71cd7116f50fd1fc650a299b29f273bdb292b819fd60b5b1d4152283b211f"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/flash_lens.part",
+      "bytes": 376,
+      "sha256": "d2f1071e2cb4a833361e291d97d9ee72dac785f1bde12f6b31c9d9ea34470efd"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/flash_lens.stl",
+      "bytes": 129684,
+      "sha256": "8f2b32157766c0b562593d13127474234900ee58e57d654d47094a2352221f9f"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/foot_left.part",
+      "bytes": 376,
+      "sha256": "40967a969527ea10a413c58f133169810cacbfddceddc02a0e2405851c396d7f"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/foot_left.stl",
+      "bytes": 1048484,
+      "sha256": "eb75b43af299fa935eb214ab71aa8fbf41caa3d5da7b3a6816dbd970941916b3"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/foot_right.part",
+      "bytes": 377,
+      "sha256": "19b191af4e73fc38a1cb44008f47aa44a180ddda5f3990e81c22b42051839ab5"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/foot_right.stl",
+      "bytes": 1048484,
+      "sha256": "986a0f244b96dafc3a58b6918107b825bbfa7cfb6021a951fa241f0a5bfe069d"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/hip_l.part",
+      "bytes": 372,
+      "sha256": "2ca04356746508736e8d18bc3bd878c75f6e024aa02ca73d3c7c0639b8033302"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/hip_l.stl",
+      "bytes": 1048584,
+      "sha256": "8225d254c22c5ad71d49fb04ec50a858ce16f28a3e1adcfcdef134e8934457d2"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/jaw.part",
+      "bytes": 369,
+      "sha256": "d5f0bbc753566f91aaae40502c348bb13b1f5e8bc7ac52fd9d2d74cf0d946c4a"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/jaw.stl",
+      "bytes": 754084,
+      "sha256": "cca791b9705d0ec7b793f0af097e85319b449bc6772982625622e705ecbf1490"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/jaw_soft.part",
+      "bytes": 375,
+      "sha256": "18cf472dc5fd1ba5fecb6f1b63475a1e39430a36536d8b4de01952739e132b02"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/jaw_soft.stl",
+      "bytes": 336984,
+      "sha256": "abcdc0e4e5c4419c0e979b3b8f4a090ab587c078b8dadfd1a6c537189fc6786a"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/left_shell.part",
+      "bytes": 377,
+      "sha256": "1bdd3296d512ff0440a09628463dedf8ef7406dc76a01b646ea758b5eab4207a"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/left_shell.stl",
+      "bytes": 1048584,
+      "sha256": "2c5015af4bf06c4efc0e14623d4dfaa9d0cba978bb12f42d68785e842db66056"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/leg_left.part",
+      "bytes": 375,
+      "sha256": "bb138ea14a91d666c8a44a09328e986e48ca984ad3f7c29b835a6fbc28bd21e1"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/leg_left.stl",
+      "bytes": 1048584,
+      "sha256": "3838560ed575452cf019b244a1715427ec8c2939a3af7a41d2f0621a9fddd6e4"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/leg_right.part",
+      "bytes": 376,
+      "sha256": "c2182947f2a2d274bb2c05ca178720b60ac714c44a9bfaac076742bd108e02bb"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/leg_right.stl",
+      "bytes": 1048584,
+      "sha256": "a8dc1fbc3e5a1691fff64318ba4102ecf9aaec9e6062f0ebd8c85abd31f4131e"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/mr126_bearing__configuration_mr126_12x6x3.part",
+      "bytes": 429,
+      "sha256": "82934f946dd36a7d7df32bb6e834fa8833b97ea6ff91227027baa5a7d88c9f6f"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/mr126_bearing__configuration_mr126_12x6x3.stl",
+      "bytes": 1048584,
+      "sha256": "162dc9c91948125e40323b8c0d47786b1ee3e0cb31a6bd8c3884aa753decf849"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/neck.part",
+      "bytes": 371,
+      "sha256": "61c77a6ec96c949a223f4ee5ded5db35b6d6dfc40b4f3462f35e991721f61b4c"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/neck.stl",
+      "bytes": 217884,
+      "sha256": "d7573e284c100fcfac24bda25754695e8d15984947947dc294c85bb4e6f5cfd3"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/neck_pitch.part",
+      "bytes": 377,
+      "sha256": "7a89b1cd61bcd45a540236b0862f99c1495cf0b3735566c039604e3ff1ec2ccd"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/neck_pitch.stl",
+      "bytes": 1048584,
+      "sha256": "cc01af6d897245d8ea6460618327cb498e35d2c972c3f59393efbc000da0309c"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/np_f550_f570_3200mah.part",
+      "bytes": 386,
+      "sha256": "71b81a09b7f168b0693d1447aae531d10e3f85d19914a567a212478a204ccc29"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/np_f550_f570_3200mah.stl",
+      "bytes": 1048584,
+      "sha256": "444d7ad53e1d68e8d4342515f34694380b015f1a5e9c4f572b89e9c0438c9f88"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/power_support.part",
+      "bytes": 380,
+      "sha256": "79e35029f84a79f3676f69376c078d38d8f77c8656f88dee4cea99f3f1504148"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/power_support.stl",
+      "bytes": 1048484,
+      "sha256": "e4b9a9851bf6452960b25234a5fc8508a61c39f32d1a6e44180ed03b5066c22c"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/prt0001.part",
+      "bytes": 373,
+      "sha256": "47fa4f9d2a8746b157d5038bea933c23515b1e9d654d9d320d4722be5dae1f7f"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/prt0001.stl",
+      "bytes": 1048584,
+      "sha256": "01e269aa9a1be109f2ce2b35287b1a23b894677c362a70d5e66585396d6ec3fe"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/right_shell.part",
+      "bytes": 378,
+      "sha256": "dbb718566eace967b3ed3ab9ee431d26ee7a7e17b678578b910ade3d73a4a54f"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/right_shell.stl",
+      "bytes": 1048484,
+      "sha256": "8772f7de32828a084919616c1c9dc704333a524f5e8b4866e59aa78b672479fa"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/rim.part",
+      "bytes": 370,
+      "sha256": "f6ed56b543a01cbaf744d1ac11f4031d90ea31ff0f7e91f748993f4be329866c"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/rim.stl",
+      "bytes": 525284,
+      "sha256": "d9da3d8b76cdcd69adc9ae08aa43c09c2fc94d4e1991d75a45639b6f7f8b88aa"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/roller_blade.part",
+      "bytes": 379,
+      "sha256": "e6ac0deb4ea261005d2654744e5f955487d2b0ab6a15c7dd1a0c805e36041008"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/roller_blade.stl",
+      "bytes": 1044784,
+      "sha256": "a66f9a8735def8a260e4971537cb61101c5537e3501b2c5b4725055531b003df"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/shaft_sleeve.part",
+      "bytes": 379,
+      "sha256": "88447eb990838f9816f844205696a076692e906e376fca7618b1496abea2b80d"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/shaft_sleeve.stl",
+      "bytes": 201684,
+      "sha256": "1d066b17a36e449afaa77b4b31e19a2bf9c8004ad1560965660af05e705a4fc2"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/soft_mouth_top.part",
+      "bytes": 381,
+      "sha256": "4a774e1b1ac3d54f32aac8df6d11c29f4494e4f942421ef78df4e5ab857a45b2"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/soft_mouth_top.stl",
+      "bytes": 500784,
+      "sha256": "632f05f7722e7005ce5ef83ffbe74fc9795815a9b60383a63536472afbc9a61b"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/sole_left__insert_molding.part",
+      "bytes": 393,
+      "sha256": "cf7caf2b427001a2d75951c5ba2255211359f40d41257bc6d4c9c96665c13f3a"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/sole_left__insert_molding.stl",
+      "bytes": 1048584,
+      "sha256": "cad07306452af0b3fdc8d9a63a3eb8a03c645b6036e6fc53a0d137e7f167a602"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/sole_right__insert_molding.part",
+      "bytes": 394,
+      "sha256": "a40ce70777ad8e266380b9b26f9b31294ee8f32c3f68324702a53b53be744948"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/sole_right__insert_molding.stl",
+      "bytes": 1048584,
+      "sha256": "b019f0bfad94565030ecdadd6fc0039f89c8d10cf8dafd6c81c0b21c4d5061f9"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/th_6p_l5_8_w5_8_p2_00_ls4_5_tl.part",
+      "bytes": 397,
+      "sha256": "587177e65a38f97253f90bff1b459400b23a7c9177ff220693052078295443cf"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/th_6p_l5_8_w5_8_p2_00_ls4_5_tl.stl",
+      "bytes": 152084,
+      "sha256": "2c4724c3d3b2d6fbf4ae23b25879e847a3ac00f7fbbcb65a36aa0cde0722a6a7"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/tire.part",
+      "bytes": 371,
+      "sha256": "530fa774a37e925307579965b268d9fcdb571ac15c9936d44ff04d03322f39d2"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/tire.stl",
+      "bytes": 777284,
+      "sha256": "c5654703b93f610047e8d085a346eae656b946804ed23ed024c0b56f32bc93d2"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/top_head_shell.part",
+      "bytes": 380,
+      "sha256": "29196c3c5b62e399152df7d4090da4e8593b0ad00bf9df5185395a15a4af4d3d"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/top_head_shell.stl",
+      "bytes": 1048584,
+      "sha256": "4f4950847c9e209f1668e0b4c83a42b6c9027b7834ec1682cc0b7fa0f7465272"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/trunk_base.part",
+      "bytes": 377,
+      "sha256": "c7254f2d00619ad7d9dd61937efb005749e4c10c852610380e775c2c1518c1c6"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/trunk_base.stl",
+      "bytes": 430084,
+      "sha256": "fc28059f231c8cca0e1f8a17f8759b6696b85a4beaa8a292a24969f45e142466"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/upper_leg_left.part",
+      "bytes": 381,
+      "sha256": "94337080ea7b99fa03f90e76e28f68ca6ec7f4388e870e721bc7fed93b4390e2"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/upper_leg_left.stl",
+      "bytes": 595084,
+      "sha256": "92e4cfd73b333c1bd56077799546aa05eadd43b3e8f67a1df10adaafa407fda6"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/upper_leg_right.part",
+      "bytes": 382,
+      "sha256": "729a872fbe87b892968f240597bc4c73021d67eb6aafd9fa020eda48ff429803"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/upper_leg_right.stl",
+      "bytes": 611684,
+      "sha256": "b1d64011edea11bda103659546f79b4e49509091adaa984e0ad41a27b19af272"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/upper_leg_rigidity_plate_left.part",
+      "bytes": 396,
+      "sha256": "af373ba129ae6ad7d18806e0b8a9947c0b1848c78ddfca37af57aeb2dad4c505"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/upper_leg_rigidity_plate_left.stl",
+      "bytes": 657884,
+      "sha256": "4bf9866cebc3a016ae8daafbd6418d7afba60ada7ea0ab69b29e515623a67506"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/upper_leg_rigidity_plate_right.part",
+      "bytes": 397,
+      "sha256": "ed9b8eb11da072a199d0f3659a04d56ee75ffe2a77370a5dbdb43265f85a5e55"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/upper_leg_rigidity_plate_right.stl",
+      "bytes": 674484,
+      "sha256": "a0685148103906574499b62286869b271bb918b6f90b9b7680e128a7707dfe38"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/xl330_mg.part",
+      "bytes": 374,
+      "sha256": "1c65f17bb325990daec27f7f989b3f2e725ed6dac8c51aa7fb8a5a5dcfeca188"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/xl330_mg.stl",
+      "bytes": 206384,
+      "sha256": "e988d9db496060b847aec8a6a5c9fe92b5f5bd873433673cee4442b0ed514bfa"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/xl330_pg.part",
+      "bytes": 374,
+      "sha256": "a47497460163a632df4bc64306f1ab53be420198428b789b51ef99cda6c9b618"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/xl330_pg.stl",
+      "bytes": 206384,
+      "sha256": "96238ed0d020ce0009cf1a5aa4b6926176c800840318ee65e4375be2298d2744"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/yaw2roll.part",
+      "bytes": 374,
+      "sha256": "5f1d85238810a1fc275f2ec90e63be9893923703f2adfa9ef0907e5d1a2302bd"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/yaw2roll.stl",
+      "bytes": 1048584,
+      "sha256": "119c15279cc758b308bee5a7580be0c4bb4f80f7dc7a7e6bda7d9ec1614251b7"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/yaw_bearing_surface.part",
+      "bytes": 386,
+      "sha256": "65885b92118cbf8ca1ed06fc88309d9b548ccd1d7d782e14acc887723af4ed63"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/yaw_bearing_surface.stl",
+      "bytes": 226684,
+      "sha256": "f1033e0482a73f100817b6d3ab0e84d830734291ec22441a14752c7fb242e385"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/yaw_roll_motion.part",
+      "bytes": 382,
+      "sha256": "51ed2ef31273fd3e21802df68d40041eefb03ccbb23db05a216a89b1a1f11988"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/assets/yaw_roll_motion.stl",
+      "bytes": 393784,
+      "sha256": "d37bc9ecfe7afd34662d300364809976241c00e696ff8338b2587a2b97da91ab"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/ball.xml",
+      "bytes": 706,
+      "sha256": "54a455bf454a9b6167655381df91593bbca86695d8d71e29fb6af69454c7c865"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/config_mjcf_allcollisions.json",
+      "bytes": 2390,
+      "sha256": "b85f5dd7484f41fb17b84676b18e8ed174daf533600ad2e38f58901637e031de"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/config_mjcf_allcollisions_rollers.json",
+      "bytes": 2508,
+      "sha256": "4f3d7be1e628a9bce46e427b190bc23a009858a8a4f62ee8f7470f7a3ec61fcc"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/derive_variant.py",
+      "bytes": 17200,
+      "sha256": "b015f0ff7ac22d3c833d15a884a1d0e7910f8fafdaa940bdd3dda0429f3cac03"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/joints_properties.xml",
+      "bytes": 1780,
+      "sha256": "6a4481a9279ffd92139479e67515df7b3510799ceb648c18fde0d58c300eae86"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/robot_allcollisions.xml",
+      "bytes": 56278,
+      "sha256": "41eddfd9ea811ccad6247fa2448dcc9b9fca250a5ff2bfbb6dcea4c3d16e78e7"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/robot_allcollisions_backlash.xml",
+      "bytes": 58634,
+      "sha256": "530a7007d9f438bd4683ccc342c4a9acf88e96b271c3a0a61a5959acbe2c8915"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/robot_allcollisions_rollers.xml",
+      "bytes": 61642,
+      "sha256": "a8e6d03c1e4b71a4c74bd9b3a4c874d4e05ec959b957a2da40a080b5165bd205"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/robot_groundcontact.xml",
+      "bytes": 47828,
+      "sha256": "0eaf0346855cb0e4c344b84e761444e8f205efe557a5585c5e4070f9fffb7d87"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/robot_groundcontact_backlash.xml",
+      "bytes": 50025,
+      "sha256": "0d8f607aa50cd9b5b39a828ad37aaa59528e89a09ee0c8ee2da4728df9025d43"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/robot_groundcontact_rollers.xml",
+      "bytes": 53196,
+      "sha256": "5c68b4e07762207611aa4262c1354cfb021d6787a162601cd293e0029621156c"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/robot_groundcontact_rollers_backlash.xml",
+      "bytes": 55393,
+      "sha256": "a2bb5cbe4237a2b5290ea6ba9da80a931d1916e4c6628e2aa4998ecff81c6820"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/robot_walk.xml",
+      "bytes": 46904,
+      "sha256": "5660f570320ef5f048fd48a1805dd5ec1ae66ea0edabddc93f499a6e4d6622c9"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/robot_walk_backlash.xml",
+      "bytes": 49101,
+      "sha256": "31151a22bafda999b5e9eaf4b0b28b82ab5d50106ac2ba43181288ce7040972b"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/scene.xml",
+      "bytes": 2701,
+      "sha256": "f5ce9fe474aa02c1b02de5934cad6b93f038db9299772332fe6143e93f3c373a"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/scene_allcollisions.xml",
+      "bytes": 2522,
+      "sha256": "e4a1c237ffd376082be51a8eeffd3d3f887de3a4c6e161d3e97162e8aada4a3c"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/scene_allcollisions_backlash.xml",
+      "bytes": 3135,
+      "sha256": "95659c903f5855879a3b6ae118f8ba07467051a5df125b528dfbab6ed2be119d"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/scene_allcollisions_rollers.xml",
+      "bytes": 3020,
+      "sha256": "6094ad4735454516d8ff7e15929dacd8a6dfe84cb482fd4c76ba3c7c404cde2b"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/scene_backlash.xml",
+      "bytes": 3135,
+      "sha256": "9a2b43cc91832e11f1bb65d1061d7d4aef38a1e8da4281771535e8add44d399b"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/scene_rollers.xml",
+      "bytes": 3020,
+      "sha256": "5ac64df0f6f9ea6d6d6915652f63d5d196ab9deebbeb90ebe52fd1a6411506ab"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/scene_rollers_backlash.xml",
+      "bytes": 3223,
+      "sha256": "99b3b94176dc4137be1d7c49aff05bc83325661ec1395cc129446f40a9a54aa9"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/scene_walk.xml",
+      "bytes": 2683,
+      "sha256": "ff4c1d27e543fb52fd07e4446bbfeac09964c87cd6ddfd4fa5786e4982c8a6c6"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/scene_walk_backlash.xml",
+      "bytes": 3117,
+      "sha256": "f60d46f5816d61915e179e7475de9acec2db63f2f76ef5a67cd1f7425c75d907"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck/sensors.xml",
+      "bytes": 357,
+      "sha256": "47854a0ab18261f069553e1572e0c329c4f39e4557dbdada71e0dc62af14ee20"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/microduck_constants.py",
+      "bytes": 15141,
+      "sha256": "2dbe90719bfd3dd484522e71aef3bef2876b2359eb9b579eb048d712dac7beb0"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/testbench_constants.py",
+      "bytes": 1777,
+      "sha256": "bf5e95376131471443e1daddf5abb0bc6326bc6b5c49bfb352774bcc6b011b9f"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/xl330_test_bench/assets/arm.part",
+      "bytes": 369,
+      "sha256": "081b71065888ab6ccb90b601e21438a115d748a19164d0d1d0ac19fffbb3bbef"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/xl330_test_bench/assets/arm.stl",
+      "bytes": 151284,
+      "sha256": "2b5adeff9acddca7ca3f14ca502687bdccb0d5718ca5eee5ea8e0b7b92fe460e"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/xl330_test_bench/assets/axis.part",
+      "bytes": 370,
+      "sha256": "e50bc0c3d0d0efc2c0389db3da6614b38d1ac3d63b586bd0c419c097be35a6d3"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/xl330_test_bench/assets/axis.stl",
+      "bytes": 14484,
+      "sha256": "435cdf37cd5cfd9cc7ce1202fcf075aebabffbf6cf1249a8e8d3a93d6350b244"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/xl330_test_bench/assets/bench_holder.part",
+      "bytes": 378,
+      "sha256": "e54085f77346853620ce55bf8bac6c6ba1e5569bda857edf851890605ec96327"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/xl330_test_bench/assets/bench_holder.stl",
+      "bytes": 60284,
+      "sha256": "3a46df8b07b5b7eda4a0f68642cc90e4a557cb3f8678e49a2508b9225a26cba1"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/xl330_test_bench/assets/part_1.part",
+      "bytes": 372,
+      "sha256": "e49e473f52d3f72fd8dcdffa16bece1dd019ecba220721a5c03fd42986901367"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/xl330_test_bench/assets/part_1.stl",
+      "bytes": 151284,
+      "sha256": "2b5adeff9acddca7ca3f14ca502687bdccb0d5718ca5eee5ea8e0b7b92fe460e"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/xl330_test_bench/assets/part_2.part",
+      "bytes": 372,
+      "sha256": "b0c87058dda6e65b78ce252b0da49cc77f4e7101d6d9a1be1cfcff4ff8293208"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/xl330_test_bench/assets/part_2.stl",
+      "bytes": 28884,
+      "sha256": "6f57229eb624849885294536527402ebd6a2e4933e086ad80eda1604d3fbec0c"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/xl330_test_bench/assets/part_3.part",
+      "bytes": 372,
+      "sha256": "f8021a43202b3a5b3af40455f4790a1fa85695ddec8dd38fb1ea8d6970a9bb30"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/xl330_test_bench/assets/part_3.stl",
+      "bytes": 60284,
+      "sha256": "3a46df8b07b5b7eda4a0f68642cc90e4a557cb3f8678e49a2508b9225a26cba1"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/xl330_test_bench/assets/part_4.part",
+      "bytes": 372,
+      "sha256": "7bc00fb470725890737598e59ee990a2bb82c242994f671d92b3fa597e4234d5"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/xl330_test_bench/assets/part_4.stl",
+      "bytes": 28884,
+      "sha256": "4e5b08e92d99bb9fa2d0f4b00f9c1f25b98092f1594e9735c38caef76a4475a7"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/xl330_test_bench/assets/part_5.part",
+      "bytes": 372,
+      "sha256": "e650c96517ea0fc724fc6042043a7fa9bcba94faa26f9d5cdfcc0fc4b519e930"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/xl330_test_bench/assets/part_5.stl",
+      "bytes": 14484,
+      "sha256": "435cdf37cd5cfd9cc7ce1202fcf075aebabffbf6cf1249a8e8d3a93d6350b244"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/xl330_test_bench/assets/spacer.part",
+      "bytes": 372,
+      "sha256": "55d9bfc8ab9583b8f9967762d2e79821f27bdfe539790ac69968058b25fd4bbc"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/xl330_test_bench/assets/spacer.stl",
+      "bytes": 28884,
+      "sha256": "6f57229eb624849885294536527402ebd6a2e4933e086ad80eda1604d3fbec0c"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/xl330_test_bench/assets/weight.part",
+      "bytes": 372,
+      "sha256": "612e03a44dc3d61747e6504a9df7b927117503dfeeba38fe132ca697870c2164"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/xl330_test_bench/assets/weight.stl",
+      "bytes": 28884,
+      "sha256": "4e5b08e92d99bb9fa2d0f4b00f9c1f25b98092f1594e9735c38caef76a4475a7"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/xl330_test_bench/assets/xl330.part",
+      "bytes": 371,
+      "sha256": "e1e95b797098ec0e855db86c7d316b689dd04445d838c92a2bfc8d6a624efa50"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/xl330_test_bench/assets/xl330.stl",
+      "bytes": 206384,
+      "sha256": "c9f6bf7dd9d8b307a4174b40ff12517b3ea470e5535319a5b7dcce4ba52cdfe1"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/xl330_test_bench/config.json",
+      "bytes": 508,
+      "sha256": "c66518cd6fade3bbe881be0ab9b6e1ac395ddfb41a9b3ce5b39dfdf58e3a0210"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/xl330_test_bench/joints_properties.xml",
+      "bytes": 909,
+      "sha256": "5204d854ca41a08b752be733acc7abe238c279f6525cbf2c532792446b187458"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/xl330_test_bench/scene.xml",
+      "bytes": 932,
+      "sha256": "711f1503b4cee29270f206bd538de38fbd9df18cb2c12ff6a012061fadce247c"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/robot/xl330_test_bench/xl330_test_bench.xml",
+      "bytes": 4598,
+      "sha256": "b189f8c9d97b1e8fd11a67e8270f379042f863bca24d3af03970194c5e3451f2"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/sim/__init__.py",
+      "bytes": 336,
+      "sha256": "f13d4940266b9579529074bc60426353ed8fc6f49bf8f480691d30e8e4276e22"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/sim/body_server.py",
+      "bytes": 27370,
+      "sha256": "2040c827628c33fee998944bce1fcd456c4b993802bb473f016681688bff7b08"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/sim/camera.py",
+      "bytes": 7045,
+      "sha256": "5f2e6c83b33e594583cbd5f3e003c3b8bb77f7a0e7b734d86ba0b2c821eaed71"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/sim/tof.py",
+      "bytes": 4530,
+      "sha256": "256c06bac5ac64a02f3e065785bd70314b616c58da3cb94f93484c9e00d42663"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/tasks/__init__.py",
+      "bytes": 12581,
+      "sha256": "08f888adfe61cdfdec70b464b9ecd2e25b58a0f24592354a84d7cffe18f37775"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/tasks/backlash.py",
+      "bytes": 4344,
+      "sha256": "35598c2a3db496527fb8835269b4e0ac0eddcc86e683a7af447933c7281d0e22"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/tasks/distill.py",
+      "bytes": 21302,
+      "sha256": "ba1edb494cf89c30af3cc0eaafe490b10ff05ec36a554ac3dfcf1ab523b28332"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/tasks/mdp.py",
+      "bytes": 342139,
+      "sha256": "893fbd4e0b34d93cb2942038c8b0aac59bdba4f55e70f3998a28aa421f3eccc4"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/tasks/microduck_ball_kick_env_cfg.py",
+      "bytes": 32468,
+      "sha256": "a8ee7b954be43cfb1d8ac9aac98bbf037b4698bbb499b45b8dcca61ff0a182ec"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/tasks/microduck_ground_pick_env_cfg.py",
+      "bytes": 33173,
+      "sha256": "47d80fbeb510c34f684db83bfd6f841c0a0a12c08443f056c4c6b0b671d6f8ed"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/tasks/microduck_roller_crouch_env_cfg.py",
+      "bytes": 19650,
+      "sha256": "15e7c68a5c16972f66e30797bc89142b424949636e83b062676de02e34c35dac"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/tasks/microduck_roller_slope_env_cfg.py",
+      "bytes": 12202,
+      "sha256": "e39f7aa971e0865c66ad5f07d52ab4f89decbec321f6c9abe604baa2258baaa4"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/tasks/microduck_roller_standup_env_cfg.py",
+      "bytes": 27493,
+      "sha256": "1533b0b017cd5bc7054ce61b18fb98bcd0d94a35784ff32476bee7f3ca5e8d1a"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/tasks/microduck_roulade_env_cfg.py",
+      "bytes": 35349,
+      "sha256": "023274405a6f23728b0c89bb3aeddd7016bb116aa8aa574f3853238f47f42fe9"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/tasks/microduck_sitstand_env_cfg.py",
+      "bytes": 49470,
+      "sha256": "a243d42d914f6ab6dee6dee9b1b2fd189fb75702327cbded93ff8a82a04a54b7"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/tasks/microduck_spin_env_cfg.py",
+      "bytes": 19999,
+      "sha256": "4185e5123c45dbe4626f0b6c239dd4de6d5e23783aeafd094653e87b99e12c66"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/tasks/microduck_standup_env_cfg.py",
+      "bytes": 58631,
+      "sha256": "123e9bf45655a9bb0b5916b85d8bcc7c1ee72290b4f890983170d927881529e2"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/tasks/microduck_velocity_env_cfg.py",
+      "bytes": 46344,
+      "sha256": "f1f0b861059074bc9051cd887c978f51007730d5b0f80db56522048d110171bc"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/tasks/microduck_velocity_rollers_env_cfg.py",
+      "bytes": 31865,
+      "sha256": "688ccc6961272897a88161e3b4f459d938a139167652e4be3722f1a89b53e24b"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/tasks/microduck_velocity_swizzle_env_cfg.py",
+      "bytes": 9597,
+      "sha256": "1bfd2123317d2552a549a625571739ad2499fc40e69e75ecf9349978af850ac4"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/tasks/microduck_velstand_env_cfg.py",
+      "bytes": 58696,
+      "sha256": "c0645b17900d70f14c46ebf1e918e18f0c435fdd5d2339b614cd0101ae991bb9"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/tasks/slope_terrain.py",
+      "bytes": 5004,
+      "sha256": "1ce48eef8b4bd82cde94d7c9f50f19d2992f4dc8d3b5b5d314b7381bc572b8a0"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/tasks/symmetry.py",
+      "bytes": 7964,
+      "sha256": "4e9633dc9e0d4a81d28dbf63b090c6eaa5574c535d06ed388db03c42d0891d90"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/tasks/testbench_env_cfg.py",
+      "bytes": 9481,
+      "sha256": "d254218ca3f491e52d471ad033ebd1cb39a339f1f21394ea55e2bec4f3dc2776"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/train_cli.py",
+      "bytes": 1456,
+      "sha256": "6c1e118d2bf65f86f6b932dd41b4ddff2a20a0633194a03072f700c7bfa8e372"
+    },
+    {
+      "path": "upstream/src/mjlab_microduck/train_hook.py",
+      "bytes": 3146,
+      "sha256": "d40642a6cdc9b0bd11bda98c5c1023bbc6dabcf9a63ad1314965c020ef2bbabd"
+    },
+    {
+      "path": "verify.py",
+      "bytes": 512,
+      "sha256": "2f23e170daf553680bb4bb37842a9c4cce6e2b006c744301931a7ac1260fedcc"
+    }
+  ]
+}

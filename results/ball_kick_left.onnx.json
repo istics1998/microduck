@@ -1,0 +1,46 @@
+{
+  "deployment_no_push": false,
+  "standby_policy": "alpha_stand.onnx",
+  "settle_seconds": 1.0,
+  "reset_policy_history_at_entry": false,
+  "speed_feedback": false,
+  "observer_profile": null,
+  "behavior_duration_override": null,
+  "file": "ball_kick_left.onnx",
+  "case": "kick_left",
+  "task": "Mjlab-BallKickLeft-Flat-MicroDuck",
+  "status": "executed",
+  "seconds": 7,
+  "seed": 42,
+  "active_policy_ticks": 25,
+  "reset_count": 0,
+  "command_adapter": null,
+  "requested_speed": null,
+  "policy_path": "assets/ball_kick_left.onnx",
+  "policy_sha256": "d6928284dccd3dd61e08bf2f760effa74309fbefd97b2b31afb2a60f526d196a",
+  "action_scale": 1.0,
+  "physics": "MuJoCo Warp+BAM, legacy plastic servos, canonical 61-to-65 mapping",
+  "initial_tilt_deg": 2.305880546569824,
+  "external_interval_pushes": true,
+  "termination_mode": "deployment without automatic fall reset; final pose is reported",
+  "min_height": 0.10690078884363174,
+  "max_tilt_deg": 5.03178071975708,
+  "final_height": 0.1161763072013855,
+  "final_tilt_deg": 0.5661368370056152,
+  "displacement_xyz": [
+    -0.004101663827896118,
+    0.03171514719724655,
+    0.0008109137415885925
+  ],
+  "video": "results/ball_kick_left.mp4",
+  "mean_body_velocity_after_4s": [
+    -0.00011942203127546236,
+    0.00011362370423739776,
+    0.00012329961464274675
+  ],
+  "ball_displacement_xyz": [
+    -0.14979897439479828,
+    6.219958782196045,
+    -0.000367186963558197
+  ]
+}

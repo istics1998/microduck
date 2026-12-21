@@ -1,0 +1,763 @@
+{
+  "repository": "https://github.com/pollen-robotics/microduck_rl",
+  "commit": "29fe1f1a50ba2f05f196c3979da8b42622413d21",
+  "snapshot_files": [
+    {
+      "path": "LICENSE",
+      "git_blob": "5babf660c98eac4418422e1a62a5d9fc51a4d63e"
+    },
+    {
+      "path": "LICENSE-MODELS.md",
+      "git_blob": "b7eb7fc4c20a686984d7d19b0b2f1f9750252e76"
+    },
+    {
+      "path": "README.md",
+      "git_blob": "34375132fc84754094dc1dab1a5707bb91fafabc"
+    },
+    {
+      "path": "pyproject.toml",
+      "git_blob": "48f778ff5161ea2eafa0ef42fd5631429d0809ae"
+    },
+    {
+      "path": "src/mjlab_microduck/__init__.py",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "src/mjlab_microduck/actuator/__init__.py",
+      "git_blob": "170f7c0500c132c5cdb391c7693d8bcbc120b0b0"
+    },
+    {
+      "path": "src/mjlab_microduck/actuator/friction_dr_bam.py",
+      "git_blob": "863c2f1d98207cc49f9190bdefaed11397731d8a"
+    },
+    {
+      "path": "src/mjlab_microduck/bam_servos.py",
+      "git_blob": "f5b4b08e6a68d16810eef41b468cbda5528b251a"
+    },
+    {
+      "path": "src/mjlab_microduck/checkpoints.py",
+      "git_blob": "7189eb79c88938805302f603677b413357978c26"
+    },
+    {
+      "path": "src/mjlab_microduck/export.py",
+      "git_blob": "0784b808653ab26ee2ca15c78711474e68dd7ec7"
+    },
+    {
+      "path": "src/mjlab_microduck/hf_jobs.py",
+      "git_blob": "2542f0b35a18bcff04de6f72dfb34b4bd84b4d07"
+    },
+    {
+      "path": "src/mjlab_microduck/layout.py",
+      "git_blob": "4c6aea06b8310ffa3c00d05a97c4159f570fddad"
+    },
+    {
+      "path": "src/mjlab_microduck/legacy_ckpt.py",
+      "git_blob": "c5a3ecbe51da3596eccbbb46c6f715df3e74a691"
+    },
+    {
+      "path": "src/mjlab_microduck/pickup/__init__.py",
+      "git_blob": "d47e85c499601a63ae071d94b38dfd874eafc8b4"
+    },
+    {
+      "path": "src/mjlab_microduck/pickup/features.py",
+      "git_blob": "8ca41cc403e352dd186255f726feefc47fbdd209"
+    },
+    {
+      "path": "src/mjlab_microduck/pickup/hand.py",
+      "git_blob": "a7248f91517be84e94e03d9079eb0d528ab588b4"
+    },
+    {
+      "path": "src/mjlab_microduck/pickup/model.py",
+      "git_blob": "2be8aaf02dbbbc574e91f79eea0b51db9cf17f67"
+    },
+    {
+      "path": "src/mjlab_microduck/publish/__init__.py",
+      "git_blob": "9520b13361fede055d28a9ca7e6ef75276b123f6"
+    },
+    {
+      "path": "src/mjlab_microduck/publish/cli.py",
+      "git_blob": "973e29bebb8aa699c7df9f6eb5be244271aec868"
+    },
+    {
+      "path": "src/mjlab_microduck/publish/manifest.py",
+      "git_blob": "cd1ad70ef819034781ce461e396b68adf483a70e"
+    },
+    {
+      "path": "src/mjlab_microduck/publish/training.py",
+      "git_blob": "ab04e70683707dda3db9518deab1fc192d531155"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/__init__.py",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/add_backlash.py",
+      "git_blob": "2ff88034768a0740249d25c36108f3beecddfb8a"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/additional.xml",
+      "git_blob": "6feeca2e98071b17f3bed723729557874066222b"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/allcollisions_contacts.xml",
+      "git_blob": "4d170960e57c9c99b1e4dd5b474c37d470d45311"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/22x16x4_bearing__configuration__22x16x4_sealed.part",
+      "git_blob": "a4716ea9ae7c66c9d093426a62e188d8ea920e51"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/22x16x4_bearing__configuration__22x16x4_sealed.stl",
+      "git_blob": "dc6c7764c4dc0dd5289f7eeb153ac29cd1e78698"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/ankle_left.part",
+      "git_blob": "8ddb902bb43abff1edacfc05817a126cdf3db5af"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/ankle_left.stl",
+      "git_blob": "9b1cfa50791fef5d192499f24dd355504c974a00"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/ankle_right.part",
+      "git_blob": "63a4efff7a45e4606d443aaf16ec737d2c99b441"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/ankle_right.stl",
+      "git_blob": "0a3941943690b209db61b41a516146d9b5497e27"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/bearing_f6700.part",
+      "git_blob": "4978ffd26a2c20236c488227c968c473cdac8532"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/bearing_f6700.stl",
+      "git_blob": "ab02bdfacb32320014df09856af288ab407adac5"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/bottom_head_shell.part",
+      "git_blob": "2d3b5c0c7e74b14f14b7e5d38b96f3c3557d22aa"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/bottom_head_shell.stl",
+      "git_blob": "213501ec0d13938c94e75f68a604177bba0d8470"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/cable_guide.part",
+      "git_blob": "c33bd6445bca4437f6dff3033b51eb2132cd5753"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/cable_guide.stl",
+      "git_blob": "f5d77ab71220e253d24080ae8203d32ae5940c3b"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/eye.part",
+      "git_blob": "2e2b9134d8bc5994c566fa2364a24c8b5fc0fadc"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/eye.stl",
+      "git_blob": "c504e56c61a591b33d5102ba17c846df0bdb60c6"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/face_part.part",
+      "git_blob": "503921b6ac8cd4edb575ce6933150118eb897f0e"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/face_part.stl",
+      "git_blob": "9c8d59dca69bb13ee654fa4fdaee631fed6c4cbc"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/flash_lens.part",
+      "git_blob": "89e028b79236c5a62fe6430793b214e045b0552e"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/flash_lens.stl",
+      "git_blob": "5143b3ff8eeae9063722d9e6b37c12a52da66b20"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/foot_left.part",
+      "git_blob": "b2089eb90167e26e5d1f83019dc82b6a338ae85d"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/foot_left.stl",
+      "git_blob": "f6f99f070c7871adf199d387f6831ba7c0936508"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/foot_right.part",
+      "git_blob": "46890e4d10e101e13648b804720ada6568d395f6"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/foot_right.stl",
+      "git_blob": "06acef24ef54131f032416087b834eeb83b9fa2a"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/hip_l.part",
+      "git_blob": "a59386449d914f8bc48951c9c1c546c23be5f73c"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/hip_l.stl",
+      "git_blob": "003acd409eccc548880224d856eb1a5cff59e7d0"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/jaw.part",
+      "git_blob": "d7b177cb79a7eb2917c021dda4c76a77bcce78e8"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/jaw.stl",
+      "git_blob": "cf622f57eaa3d415c1a9ac6c91c621db01bd0f16"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/jaw_soft.part",
+      "git_blob": "3f16d42d632b8d59c363328784dc6c8ab7ead203"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/jaw_soft.stl",
+      "git_blob": "93a6220f5419ec0aed8b5be71c22a823d8ea0f63"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/left_shell.part",
+      "git_blob": "ae60300326838ddcc26d27592776dc3cc9eb4924"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/left_shell.stl",
+      "git_blob": "94c1666172cbc10bd821d02ebbc3760331af4d22"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/leg_left.part",
+      "git_blob": "ce7062568599e329d5cc91b788e7085cd9caeedc"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/leg_left.stl",
+      "git_blob": "7fa5e2ebd5169e485dc230014b24a101fc9e8fe5"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/leg_right.part",
+      "git_blob": "a6da13f2d00015baaa4435a047632e1d7aea95ba"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/leg_right.stl",
+      "git_blob": "b66c8023450d3d4d2b4e01621d122339809fabb0"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/mr126_bearing__configuration_mr126_12x6x3.part",
+      "git_blob": "860438eabf9a1ca88638f2b9e1eef3aae9ffa303"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/mr126_bearing__configuration_mr126_12x6x3.stl",
+      "git_blob": "7c906530bd042d34e4e4efd7e06f2594d6f14b4b"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/neck.part",
+      "git_blob": "cae4ab792854a4e44d89e40ec7716d6446d06877"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/neck.stl",
+      "git_blob": "b0714bd6e0aa9bfb1fc524c7f55eb8c7eed22bd0"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/neck_pitch.part",
+      "git_blob": "8d4917d486522e680e9f4a7e81d0be1bf56d0849"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/neck_pitch.stl",
+      "git_blob": "0f73dc64d15a8a402a25d157eec66d0c5c74495f"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/np_f550_f570_3200mah.part",
+      "git_blob": "4d9f9f96e8345874ae523a229770d3b59505d8cc"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/np_f550_f570_3200mah.stl",
+      "git_blob": "9c53a885b7eb0e61f85cd8554a99333fef2150ab"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/power_support.part",
+      "git_blob": "de08287c8a6c18c43667532e85c52b8e7d28fd0c"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/power_support.stl",
+      "git_blob": "7bac496c4565051baf4015109279a82b62490672"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/prt0001.part",
+      "git_blob": "b834fa2b09abc6b72acd9c7c2442d2fd2f835442"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/prt0001.stl",
+      "git_blob": "78780a4ca62fe3ea999670bdee9bd50be13bd47b"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/right_shell.part",
+      "git_blob": "64cfc0800264bc9164682c87025d8205bb49577b"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/right_shell.stl",
+      "git_blob": "548486782bb0e85adf31bec1de2014a1954e59ae"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/rim.part",
+      "git_blob": "8de9f081f7f3918e4e3f69847223dc8fdc9c996f"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/rim.stl",
+      "git_blob": "e18a0103430bb14a96531df8de55c5a38c74e0c3"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/roller_blade.part",
+      "git_blob": "dbbe2aec85707fb94cbeb12b05246778766e4107"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/roller_blade.stl",
+      "git_blob": "e34e6748cc97867adb0a883506da10c9cea5e654"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/shaft_sleeve.part",
+      "git_blob": "375791e36bced7bce9e17259ec08af0803509e3b"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/shaft_sleeve.stl",
+      "git_blob": "37eeb919ca4557a8419819d91fea69fee6b90460"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/soft_mouth_top.part",
+      "git_blob": "20777460751b3519cd7f1a3cd0b6e822aec51057"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/soft_mouth_top.stl",
+      "git_blob": "de1086dc99f98d7d3bb84be05941b5b23c9ca791"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/sole_left__insert_molding.part",
+      "git_blob": "de090bbff30f9e01c225cc8b12d22c843609f09f"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/sole_left__insert_molding.stl",
+      "git_blob": "ee7b96bef1ed7a21d146017d793580f1a42d6d13"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/sole_right__insert_molding.part",
+      "git_blob": "117215148a16df39609d42c894eb90ac49db520b"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/sole_right__insert_molding.stl",
+      "git_blob": "dcc0b75cd46a84b8b48a4a00bb4f16b55c20e485"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/th_6p_l5_8_w5_8_p2_00_ls4_5_tl.part",
+      "git_blob": "a74eeb81ae01289060f874e4ad60fe41a4ddb140"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/th_6p_l5_8_w5_8_p2_00_ls4_5_tl.stl",
+      "git_blob": "fc582a4a57fa7429f8665abb189e620fcbad61c5"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/tire.part",
+      "git_blob": "8a9bf2874b060de3f47a507e44def570a60c8212"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/tire.stl",
+      "git_blob": "0eda36f73c52f91018e222729fe62d6650913d4c"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/top_head_shell.part",
+      "git_blob": "6deb87b17c00aad52f417bbfc1c94dda6ce511ae"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/top_head_shell.stl",
+      "git_blob": "14d488e71bfac3f5edeb425d7dbdfc19cc98603a"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/trunk_base.part",
+      "git_blob": "70fb43f59c0ae7bcc8cd9a4807e1d938096f1eb6"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/trunk_base.stl",
+      "git_blob": "97da46a04a2f276fcd0c1f3c4cf4faeabc522a60"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/upper_leg_left.part",
+      "git_blob": "9806dbb191da6b867b06caefc5bb88773d79c088"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/upper_leg_left.stl",
+      "git_blob": "4f5baa88a7856034bb0b6d3db3a6c32c11430747"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/upper_leg_right.part",
+      "git_blob": "c902b5f83a66fb5f2ba653e012735f68f4e4366a"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/upper_leg_right.stl",
+      "git_blob": "c1dd720cecef8a8b2ab614cf682063ca72248529"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/upper_leg_rigidity_plate_left.part",
+      "git_blob": "9a48bb7e6c7e21eff6cba10f53efa1c7a3398166"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/upper_leg_rigidity_plate_left.stl",
+      "git_blob": "9b27016a2e4434d327e398431da691c305425814"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/upper_leg_rigidity_plate_right.part",
+      "git_blob": "2a848548e36ed0573c9ec67bf756f624e53bed05"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/upper_leg_rigidity_plate_right.stl",
+      "git_blob": "d3f2eab4dbc5ae1ac8aeaae374ef2e74f2c45994"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/xl330_mg.part",
+      "git_blob": "29879a6bf40a883794aee977dae37700e70ce128"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/xl330_mg.stl",
+      "git_blob": "3d8e4fcef77f24ed4577d30a938e57907cd41870"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/xl330_pg.part",
+      "git_blob": "835061cd74c7d86dd7b802366cd91e81229a9e38"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/xl330_pg.stl",
+      "git_blob": "036fba0df9acdd1568d5fcb13fe68673b1abde83"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/yaw2roll.part",
+      "git_blob": "90b1431300265f4e6ceed5e9d8c6cae14bff2faa"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/yaw2roll.stl",
+      "git_blob": "53970c856f14fbe32b14d4268740c698ab190363"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/yaw_bearing_surface.part",
+      "git_blob": "19ef5386cec847e6a27cbe27db67123b7d75ba89"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/yaw_bearing_surface.stl",
+      "git_blob": "ed9e184dc6adb041925886d0c995800d911d314b"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/yaw_roll_motion.part",
+      "git_blob": "19ae162ecbdd50e7333442ed242cd436968b0d8a"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/assets/yaw_roll_motion.stl",
+      "git_blob": "e28f8693b6c7b5852ed0ebdc2827aed1e8fc8202"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/ball.xml",
+      "git_blob": "42c3278eb5f5498e8204bc9696bf223c810e7d2e"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/config_mjcf_allcollisions.json",
+      "git_blob": "99daa36b96f02452dc13bad01798106f0ece9801"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/config_mjcf_allcollisions_rollers.json",
+      "git_blob": "3320b1c815b032739feb9f874ae24f02d81ca02c"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/derive_variant.py",
+      "git_blob": "cc2a69d48f3d91318c33adbda044aa27e9edcdef"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/joints_properties.xml",
+      "git_blob": "ad2e7558204743c6532223e5f5d5f69c419250d4"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/robot_allcollisions.xml",
+      "git_blob": "2e81079c2a0d27408fc89ad0e7a1c81a379e9476"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/robot_allcollisions_backlash.xml",
+      "git_blob": "bf62c9dd3deeac546323bd8c5672f6ce6701fa10"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/robot_allcollisions_rollers.xml",
+      "git_blob": "44103175b9fd59de9637e01ad8990fd20b7961a2"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/robot_groundcontact.xml",
+      "git_blob": "720d1f9b4f7cce529e9c782d66a4a27119d834a5"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/robot_groundcontact_backlash.xml",
+      "git_blob": "f1ea33257940cc6c0e7d0c49b02ecd30066e9b09"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/robot_groundcontact_rollers.xml",
+      "git_blob": "46d57c03c6bfa5657684770914f0512cac3570d6"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/robot_groundcontact_rollers_backlash.xml",
+      "git_blob": "cb48ce8d25eb79ae45844b8ad33310ce6fc35aae"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/robot_walk.xml",
+      "git_blob": "cc69037188abb79f9a940c27feee0f4c6429276c"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/robot_walk_backlash.xml",
+      "git_blob": "5c0bd12168299e844f69577bbfde464ea700e3db"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/scene.xml",
+      "git_blob": "aed1e5fd27250399d6d1b3dfaf37bf0621bd4cf8"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/scene_allcollisions.xml",
+      "git_blob": "d91b6106015f6d723b63429b934134cba0a14eff"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/scene_allcollisions_backlash.xml",
+      "git_blob": "14df93656b60803e268ca77f29b84606b58ab689"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/scene_allcollisions_rollers.xml",
+      "git_blob": "aea2db39c81b28661bf63a488e85bd80e78a4def"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/scene_backlash.xml",
+      "git_blob": "36404d03fbf84a490b0dfa6bb899c256e6ec09bc"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/scene_rollers.xml",
+      "git_blob": "252fc4a2eba24fa69debca468e097579aa66c648"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/scene_rollers_backlash.xml",
+      "git_blob": "8c14e7e46df4d54e64ca5cfe3ef51613cc43db21"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/scene_walk.xml",
+      "git_blob": "5efe533b1a8d5b378e361b6ea5c763d3b1750df0"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/scene_walk_backlash.xml",
+      "git_blob": "3c623ca0515d7f3c8d3b1a9128c21f02008e7812"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck/sensors.xml",
+      "git_blob": "a2be91b7ff8f47643fe0937eb2d89f91069827ba"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/microduck_constants.py",
+      "git_blob": "9eef45c28f116aacc077ef73256cffeea51dbe04"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/testbench_constants.py",
+      "git_blob": "e676e5918a0f3b79630bba28667b8324e75cd258"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/xl330_test_bench/assets/arm.part",
+      "git_blob": "51da6d449b6f2ed496acb1f82ff62fc95ea5aa77"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/xl330_test_bench/assets/arm.stl",
+      "git_blob": "a8dbbf40cc1925082c2554b550bee0a709df2200"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/xl330_test_bench/assets/axis.part",
+      "git_blob": "de3f789bff930380475fd3c1a8c987b382c768dd"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/xl330_test_bench/assets/axis.stl",
+      "git_blob": "7cd475fbbc17abd6c8953c03c9ab02c5d74b33e7"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/xl330_test_bench/assets/bench_holder.part",
+      "git_blob": "62d6f930940d10c6816ea07c5b387f65ae5628a9"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/xl330_test_bench/assets/bench_holder.stl",
+      "git_blob": "32cfa186dccd172761f998cd5ec2b5566c058210"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/xl330_test_bench/assets/part_1.part",
+      "git_blob": "1c0a3885dff7a135b4904eaee94ca6a98f12ac33"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/xl330_test_bench/assets/part_1.stl",
+      "git_blob": "a8dbbf40cc1925082c2554b550bee0a709df2200"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/xl330_test_bench/assets/part_2.part",
+      "git_blob": "8d4f8bf19e128dab42b59e52ac9bac7e24381acb"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/xl330_test_bench/assets/part_2.stl",
+      "git_blob": "8219a169ad1351269a6bccd54f102a10f4332663"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/xl330_test_bench/assets/part_3.part",
+      "git_blob": "bd58d22f6d7cf79d5fd512c7df778dfb63664101"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/xl330_test_bench/assets/part_3.stl",
+      "git_blob": "32cfa186dccd172761f998cd5ec2b5566c058210"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/xl330_test_bench/assets/part_4.part",
+      "git_blob": "db6b2c206e9064923bff5466f28374c2aecfebfd"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/xl330_test_bench/assets/part_4.stl",
+      "git_blob": "b5590840b429965cf9f54fe299d25d8ae63cdff1"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/xl330_test_bench/assets/part_5.part",
+      "git_blob": "2b87f2be0be2e7464acc465e0d8716c9944e332a"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/xl330_test_bench/assets/part_5.stl",
+      "git_blob": "7cd475fbbc17abd6c8953c03c9ab02c5d74b33e7"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/xl330_test_bench/assets/spacer.part",
+      "git_blob": "292fd50b40d982ce62ebbd0dafc1feca62feacb1"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/xl330_test_bench/assets/spacer.stl",
+      "git_blob": "8219a169ad1351269a6bccd54f102a10f4332663"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/xl330_test_bench/assets/weight.part",
+      "git_blob": "06dd404ae29d0c0e08cd9be929949c953be68d3e"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/xl330_test_bench/assets/weight.stl",
+      "git_blob": "b5590840b429965cf9f54fe299d25d8ae63cdff1"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/xl330_test_bench/assets/xl330.part",
+      "git_blob": "311a5fbe3f678b1847696367e7902b6a06f3070b"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/xl330_test_bench/assets/xl330.stl",
+      "git_blob": "0ea8d4fa34037b0987a64a22a104bea0ff80a8b6"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/xl330_test_bench/config.json",
+      "git_blob": "8d44975bcceb541ea54710ccf295cbfb1495c712"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/xl330_test_bench/joints_properties.xml",
+      "git_blob": "c0406a1cf62a96d05863c949e9c4e6ffa69cda6d"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/xl330_test_bench/scene.xml",
+      "git_blob": "4b9fa89bbdfb1106f9def3c284447f9acbb3bb4a"
+    },
+    {
+      "path": "src/mjlab_microduck/robot/xl330_test_bench/xl330_test_bench.xml",
+      "git_blob": "14132ba3f49cd1a32be3672b8565fca3cfed9fca"
+    },
+    {
+      "path": "src/mjlab_microduck/sim/__init__.py",
+      "git_blob": "4062e5abbc918abd806151da7c45c42e9f1c62fd"
+    },
+    {
+      "path": "src/mjlab_microduck/sim/body_server.py",
+      "git_blob": "e587a1adc7590e55048094d8c31e8140863c3d35"
+    },
+    {
+      "path": "src/mjlab_microduck/sim/camera.py",
+      "git_blob": "5769a9eb9967737a82ba146d2e0c9db0ceef6eb2"
+    },
+    {
+      "path": "src/mjlab_microduck/sim/tof.py",
+      "git_blob": "b8fb9715953f8be5d84abee54430d19cbb888e75"
+    },
+    {
+      "path": "src/mjlab_microduck/tasks/__init__.py",
+      "git_blob": "47fd59fd8fc9449af7465bce4223d3864a077395"
+    },
+    {
+      "path": "src/mjlab_microduck/tasks/backlash.py",
+      "git_blob": "e77219a482f19c1ca9db9d1b4a9d7a8bbc8099b0"
+    },
+    {
+      "path": "src/mjlab_microduck/tasks/distill.py",
+      "git_blob": "f2ec0d5190f6515a1bed76cb401d22504a87de65"
+    },
+    {
+      "path": "src/mjlab_microduck/tasks/mdp.py",
+      "git_blob": "393f5f3b7d99d274adca1f7dc5de99b9727b158f"
+    },
+    {
+      "path": "src/mjlab_microduck/tasks/microduck_ball_kick_env_cfg.py",
+      "git_blob": "5dac4144153ef06c416a0fb7ce7146792a8d727c"
+    },
+    {
+      "path": "src/mjlab_microduck/tasks/microduck_ground_pick_env_cfg.py",
+      "git_blob": "d7cc753b935c4627101cbed86151a1a915ae187b"
+    },
+    {
+      "path": "src/mjlab_microduck/tasks/microduck_roller_crouch_env_cfg.py",
+      "git_blob": "573e0c9815860d913730f47b3f748b0a9aa4731b"
+    },
+    {
+      "path": "src/mjlab_microduck/tasks/microduck_roller_slope_env_cfg.py",
+      "git_blob": "d6922cfd9bb807590fc87a41131f2d66c100b8a4"
+    },
+    {
+      "path": "src/mjlab_microduck/tasks/microduck_roller_standup_env_cfg.py",
+      "git_blob": "1d8cfd78206d442b73638a057eaf54a16aaf3afc"
+    },
+    {
+      "path": "src/mjlab_microduck/tasks/microduck_roulade_env_cfg.py",
+      "git_blob": "c6a24d0114e21c729cefc9260680f32e022ef259"
+    },
+    {
+      "path": "src/mjlab_microduck/tasks/microduck_sitstand_env_cfg.py",
+      "git_blob": "fff52fe6e3b2e31d4d4d7a384c6b379585de9145"
+    },
+    {
+      "path": "src/mjlab_microduck/tasks/microduck_spin_env_cfg.py",
+      "git_blob": "af3396d1bbbdb033e36a0cc1f8baca7fe2bcd072"
+    },
+    {
+      "path": "src/mjlab_microduck/tasks/microduck_standup_env_cfg.py",
+      "git_blob": "2c06d1c7c6dc584431901e1cd9f51be9ae2a1f6c"
+    },
+    {
+      "path": "src/mjlab_microduck/tasks/microduck_velocity_env_cfg.py",
+      "git_blob": "07ce89b3dc018c0235ce00977f20dce39459c533"
+    },
+    {
+      "path": "src/mjlab_microduck/tasks/microduck_velocity_rollers_env_cfg.py",
+      "git_blob": "bdc74006d1db09b2a4a79db17406b0a7313e9a81"
+    },
+    {
+      "path": "src/mjlab_microduck/tasks/microduck_velocity_swizzle_env_cfg.py",
+      "git_blob": "0dd576730f186c2409a8401b68350a54c3fd886b"
+    },
+    {
+      "path": "src/mjlab_microduck/tasks/microduck_velstand_env_cfg.py",
+      "git_blob": "c25a946360e42ef2789970f01af96af037d54698"
+    },
+    {
+      "path": "src/mjlab_microduck/tasks/slope_terrain.py",
+      "git_blob": "e4270fc6a211064f4137edd19a8e946275e1a83f"
+    },
+    {
+      "path": "src/mjlab_microduck/tasks/symmetry.py",
+      "git_blob": "286b121932e0fba757f4042da549d86fa9a8f6d6"
+    },
+    {
+      "path": "src/mjlab_microduck/tasks/testbench_env_cfg.py",
+      "git_blob": "7b6ebef8e75c20991a83c079ea2aebedef8e3103"
+    },
+    {
+      "path": "src/mjlab_microduck/train_cli.py",
+      "git_blob": "869772263959e441ae80fce6f31e721c691ce3a0"
+    },
+    {
+      "path": "src/mjlab_microduck/train_hook.py",
+      "git_blob": "2af91cdef476b55b5dca897dc2f91b5e2bb587b6"
+    }
+  ],
+  "local_patch": "patches/microduck-mouth-layout.patch"
+}

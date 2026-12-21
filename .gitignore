@@ -1,0 +1,9 @@
+.venvs/
+.venv/
+outputs/
+__pycache__/
+*.pyc
+.pytest_cache/
+OUTPUT_CHECK.json
+outputs.html
+*.log

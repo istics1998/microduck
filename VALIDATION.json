@@ -1,0 +1,87 @@
+{
+  "previous_execution": "Original isolated seed-42 release replay; all listed complete videos and records retained.",
+  "results": [
+    {
+      "project": "microduck",
+      "action": "alpha_walking",
+      "passed": true,
+      "duration_s": 8.0,
+      "decoded_frames": 200,
+      "reset_count": 0
+    },
+    {
+      "project": "microduck",
+      "action": "alpha_stand",
+      "passed": true,
+      "duration_s": 10.0,
+      "decoded_frames": 250,
+      "reset_count": 0
+    },
+    {
+      "project": "microduck",
+      "action": "velstand",
+      "passed": true,
+      "duration_s": 12.0,
+      "decoded_frames": 300,
+      "reset_count": 0
+    },
+    {
+      "project": "microduck",
+      "action": "alpha_sitstand",
+      "passed": true,
+      "duration_s": 10.0,
+      "decoded_frames": 250,
+      "reset_count": 0
+    },
+    {
+      "project": "microduck",
+      "action": "alpha_ground_pick",
+      "passed": true,
+      "duration_s": 8.0,
+      "decoded_frames": 200,
+      "reset_count": 0
+    },
+    {
+      "project": "microduck",
+      "action": "ball_kick_left",
+      "passed": true,
+      "duration_s": 7.0,
+      "decoded_frames": 175,
+      "reset_count": 0
+    },
+    {
+      "project": "microduck",
+      "action": "ball_kick_right",
+      "passed": true,
+      "duration_s": 7.0,
+      "decoded_frames": 175,
+      "reset_count": 0
+    },
+    {
+      "project": "microduck",
+      "action": "roulade",
+      "passed": true,
+      "duration_s": 8.0,
+      "decoded_frames": 200,
+      "reset_count": 0
+    },
+    {
+      "project": "microduck",
+      "action": "roller",
+      "passed": true,
+      "duration_s": 8.0,
+      "decoded_frames": 200,
+      "reset_count": 0
+    },
+    {
+      "project": "microduck",
+      "action": "roller_crouch",
+      "passed": true,
+      "duration_s": 10.0,
+      "decoded_frames": 250,
+      "reset_count": 0
+    }
+  ],
+  "publication_check": "Static packaging and source/hash audit only; simulation not rerun for GitHub publication.",
+  "limits": "Video completeness is not motion success or real-robot reliability."
+}

@@ -1,0 +1,41 @@
+{
+  "deployment_no_push": false,
+  "standby_policy": "alpha_stand.onnx",
+  "settle_seconds": 1.0,
+  "reset_policy_history_at_entry": false,
+  "speed_feedback": false,
+  "observer_profile": null,
+  "behavior_duration_override": null,
+  "file": "velstand.onnx",
+  "case": "velstand",
+  "task": "Mjlab-VelStand-Flat-Backlash-MicroDuck",
+  "status": "executed",
+  "seconds": 12,
+  "seed": 42,
+  "active_policy_ticks": 600,
+  "reset_count": 0,
+  "command_adapter": null,
+  "requested_speed": null,
+  "policy_path": "assets/velstand.onnx",
+  "policy_sha256": "ce894d30b3343036d499bfac1102bdaa58d59a21c1b58401ecb70fb6a2f63e0a",
+  "action_scale": 1.0,
+  "physics": "MuJoCo Warp+BAM, legacy plastic servos, canonical 61-to-65 mapping",
+  "initial_tilt_deg": 90.0,
+  "external_interval_pushes": false,
+  "termination_mode": "deployment without automatic fall reset; final pose is reported",
+  "min_height": 0.06867766380310059,
+  "max_tilt_deg": 89.72138977050781,
+  "final_height": 0.1135728508234024,
+  "final_tilt_deg": 3.0342845916748047,
+  "displacement_xyz": [
+    0.3872375786304474,
+    1.9046111106872559,
+    -0.0212717205286026
+  ],
+  "video": "results/velstand.mp4",
+  "mean_body_velocity_after_4s": [
+    0.24289895594120026,
+    -0.00904820766299963,
+    0.016070416197180748
+  ]
+}
